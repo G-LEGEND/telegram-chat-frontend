@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chat with harvestive customer representative</title>
   <style>
     body {
@@ -14,8 +15,8 @@
       background: #f2f2f2;
     }
     .chat-container {
-      width: 50vw;
-      height: 70vh;
+      width: 50vw;   /* half screen width on desktop */
+      height: 70vh;  /* 70% of screen height */
       background: #fff;
       border-radius: 12px;
       box-shadow: 0 4px 8px rgba(0,0,0,0.1);
@@ -109,8 +110,8 @@
     /* 📱 Mobile responsive */
     @media (max-width: 768px) {
       .chat-container {
-        width: 95vw;
-        height: 85vh;
+        width: 95vw;   /* nearly full width */
+        height: 50vh;  /* half screen height */
       }
       .msg {
         font-size: 14px;
